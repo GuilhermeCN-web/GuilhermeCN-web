@@ -1,6 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF0000&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FF0000&size=35&center=true&vCenter=true&width=1000&lines=Hello+World!+👋;I'm+Guilherme+Corrêa+Narcizo;I'm+studying+Systems+Analysis+and+Development;I'm+focusing+on+Front-End+Development.;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FF0000&size=35&center=true&vCenter=true&width=1000&lines=Hello+World!+👋;I'm+Guilherme+Corrêa+Narcizo;I'm+studying+Systems+Analysis+and+Development;I'm+focusing+on+Full-Stack+Development.;)](https://git.io/typing-svg)
 
 <br>
 
