@@ -6,7 +6,7 @@
 
 # 🚀 About Me
 
-I'm currently studying **Systems Analysis and Development** and focusing on becoming a **Full-Stack Developer**.
+Holds a degree in **Systems Analysis and Development**, with experience as a **full-stack developer**, **systems analyst**, **tester**, **UI/UX designer**, and more.
 
 I enjoy creating responsive, modern and user-friendly applications while continuously improving my programming skills.
 
