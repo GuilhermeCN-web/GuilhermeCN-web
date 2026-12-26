@@ -70,14 +70,6 @@ Here you'll find projects that document my learning journey, experiments and per
 
 </div>
 
-# 👀 Profile Views
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=GuilhermeCN-web&color=001E62&style=for-the-badge&label=PROFILE+VIEWS"/>
-
-</div>
-
 <br>
 
 <div align="center">
